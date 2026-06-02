@@ -21,3 +21,5 @@ Declarative Mapping: You define a list of routes at the start of your app. Each 
 The Router Configuration: Instead of routes: {} in your MaterialApp, you use MaterialApp.router and provide a GoRouter object.
 
 Navigation: You use context.go('/path') to jump to a screen or context.push('/path') to add a screen on top.
+
+learing : https://www.youtube.com/watch?v=p6x5mdAAJRI
