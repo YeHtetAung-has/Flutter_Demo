@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch Dev",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "flavor": "dev",
+            "toolArgs": [
+                "--dart-define=APP_FLAVOR=dev"
+            ]
+        },
+        {
+            "name": "Launch UAT",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "flavor": "uat",
+            "toolArgs": [
+                "--dart-define=APP_FLAVOR=uat"
+            ]
+        },
+        {
+            "name": "Launch Prod",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "flavor": "prod",
+            "toolArgs": [
+                "--dart-define=APP_FLAVOR=prod"
+            ]
+        }
+    ]
+}
