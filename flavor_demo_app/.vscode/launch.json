@@ -6,8 +6,10 @@
             "request": "launch",
             "type": "dart",
             "program": "lib/main.dart",
-            "flavor": "dev",
-            "toolArgs": [
+            "flutterMode": "debug",
+            "args": [
+                "--flavor",
+                "dev",
                 "--dart-define=APP_FLAVOR=dev"
             ]
         },
@@ -16,8 +18,10 @@
             "request": "launch",
             "type": "dart",
             "program": "lib/main.dart",
-            "flavor": "uat",
-            "toolArgs": [
+            "flutterMode": "debug",
+            "args": [
+                "--flavor",
+                "uat",
                 "--dart-define=APP_FLAVOR=uat"
             ]
         },
@@ -26,8 +30,10 @@
             "request": "launch",
             "type": "dart",
             "program": "lib/main.dart",
-            "flavor": "prod",
-            "toolArgs": [
+            "flutterMode": "debug",
+            "args": [
+                "--flavor",
+                "prod",
                 "--dart-define=APP_FLAVOR=prod"
             ]
         }
